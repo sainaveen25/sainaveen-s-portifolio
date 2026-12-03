@@ -36,7 +36,8 @@ const AboutSection = () => {
             About
           </motion.span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mt-3 text-foreground leading-tight">
-            Software that works<br />
+            Software that works
+            <br />
             <span className="text-gradient">at any scale</span>
           </h2>
         </motion.div>
@@ -49,20 +50,20 @@ const AboutSection = () => {
             className="lg:col-span-3 space-y-5"
           >
             <p className="text-muted-foreground text-lg leading-relaxed">
-              I'm a full stack developer who enjoys working across the entire stack — from setting up
-              databases and writing APIs to building the UI that people actually use. Most of my work
-              has been with Java and Spring Boot on the backend, and React or Angular on the frontend.
+              I'm a full stack developer who enjoys working across the entire stack from setting up databases and
+              writing APIs to building the UI that people actually use. Most of my work has been with Java and Spring
+              Boot on the backend, and React or Angular on the frontend.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Today I'm on BNY's Framework team, building and upgrading the Java frameworks that 40+
-              internal teams build on — and adding AI automation and a Model Context Protocol (MCP)
-              server so coding agents can answer framework questions and generate code. Before that,
-              at RBC Bank and Infosys, I modernised legacy banking and CRM systems, built APIs that
-              handle real traffic and set up cloud infrastructure on AWS. I care about clean code
-              that actually works in production, not just in demos.
+              Today I'm on BNY's Framework team, building and upgrading the Java frameworks that 40+ internal teams
+              build on and adding AI automation and a Model Context Protocol (MCP) server so coding agents can answer
+              framework questions and generate code. Before that, at RBC Bank and Infosys, I modernised legacy banking
+              and CRM systems, built APIs that handle real traffic and set up cloud infrastructure on AWS. I care about
+              clean code that actually works in production, not just in demos.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Master's in Computer System Analysis from University of South Florida · B.Tech from SRM Institute · Based in Tampa, FL
+              Master's in Computer System Analysis from University of South Florida · B.Tech from SRM Institute · Based
+              in Tampa, FL
             </p>
           </motion.div>
 
@@ -73,11 +74,11 @@ const AboutSection = () => {
             className="lg:col-span-2 grid grid-cols-2 gap-4"
           >
             {stats.map((stat, i) => (
-              <TiltCard
-                key={i}
-                className="bento-card text-center group"
-              >
-                <stat.icon className="text-primary mx-auto mb-3 group-hover:scale-110 transition-transform duration-300" size={20} />
+              <TiltCard key={i} className="bento-card text-center group">
+                <stat.icon
+                  className="text-primary mx-auto mb-3 group-hover:scale-110 transition-transform duration-300"
+                  size={20}
+                />
                 <p className="text-3xl font-bold text-gradient">
                   <AnimatedCounter target={stat.value} />
                 </p>
