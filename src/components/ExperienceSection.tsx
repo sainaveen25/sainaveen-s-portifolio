@@ -4,12 +4,32 @@ import TiltCard from "./TiltCard";
 
 const experiences = [
   {
+    company: "BNY",
+    role: "Full Stack Engineer — AI, Framework Team",
+    period: "Jul 2026 – Present",
+    location: "United States",
+    highlights: [
+      "Build and maintain the enterprise Java frameworks that 40+ internal application teams use as their foundation",
+      "Upgraded 100+ framework libraries and dependencies, cutting known vulnerabilities by 60%",
+      "Resolved 150+ issues reported by consuming teams, cutting average turnaround time by 35%",
+      "Shipped 10+ releases with zero breaking changes for dependent applications",
+      "Built backend and frontend features that cut developer onboarding time by 30%",
+      "Added AI automation for code upgrades and issue fixes, reducing manual effort by 40%",
+      "Designed a Model Context Protocol (MCP) server so AI agents can answer framework questions and generate code — support requests dropped 25%",
+      "Use Devin, Claude and GPT alongside IntelliJ IDEA to deliver about 30% faster",
+    ],
+    tech: ["Java", "Spring Boot", "MCP", "AI Automation", "Devin", "Claude", "GPT", "IntelliJ IDEA", "Git", "Agile"],
+    accent: "accent",
+  },
+  {
     company: "RBC Bank",
     role: "Java Full Stack Developer",
-    period: "Nov 2024 – Present",
+    period: "Nov 2024 – Jun 2026",
     location: "Remote (Contract)",
     highlights: [
       "Built secure banking APIs using Java 17 and Spring Boot that handle day-to-day financial transactions",
+      "Integrated OpenAI GPT-4 APIs to add conversational AI and chatbots to enterprise apps",
+      "Mentored a team of 8 engineers, lifting sprint velocity by 20%",
       "Moved 15+ older services to a modern Spring Boot setup, which made things about 25% faster",
       "Set up Docker and Kubernetes for deployments — releases now take 30% less time",
       "Built frontend dashboards with React 18 and Angular 15 using TypeScript",

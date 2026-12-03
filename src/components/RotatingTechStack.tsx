@@ -1,7 +1,9 @@
 import { useState, useEffect } from "react";
 
 const techRoles = [
+  "Full Stack Engineer — AI",
   "Full Stack Developer",
+  "MCP Server & AI Automation",
   "Java & Spring Boot Developer",
   "Cloud & AWS Engineer",
   "React Frontend Developer",

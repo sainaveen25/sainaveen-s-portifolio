@@ -62,13 +62,11 @@ const HeroSection = () => {
           </div>
 
           <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-3 sm:mb-4 leading-relaxed font-light px-2">
-            I build the backend systems and web apps that keep businesses running.
-            Banking platforms, cloud migrations, internal tools — if it needs to be{" "}
-            <span className="text-foreground font-medium">reliable and fast</span>, I've probably built something like it.
+            I build the frameworks, banking platforms and web apps that keep businesses running —
+            and lately, the <span className="text-foreground font-medium">AI tooling</span> that helps engineers ship them faster.
           </p>
           <p className="text-sm sm:text-base text-muted-foreground max-w-xl mx-auto mb-5 sm:mb-6 leading-relaxed">
-            <span className="text-foreground font-medium">7+ years</span> working with Java, Spring Boot, React, and AWS.
-            Currently based in Tampa, FL.
+            <span className="text-foreground font-medium">7+ years</span> with Java, Spring Boot, React and AWS. Now a Full Stack Engineer on BNY's Framework team.
           </p>
 
           <div className="flex items-center justify-center gap-1.5 text-xs sm:text-sm text-muted-foreground mb-8 sm:mb-12">

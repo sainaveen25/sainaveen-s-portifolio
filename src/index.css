@@ -361,3 +361,38 @@ html {
 .glass {
   will-change: auto;
 }
+
+/* ===== AURORA + SPOTLIGHT BACKGROUND ===== */
+.aurora-blob {
+  position: absolute;
+  width: 55vmax;
+  height: 55vmax;
+  border-radius: 9999px;
+  filter: blur(120px);
+  opacity: 0.12;
+  will-change: transform;
+}
+.aurora-1 { background: hsl(var(--primary)); top: -20%; left: -10%; animation: aurora-drift 28s ease-in-out infinite; }
+.aurora-2 { background: hsl(var(--accent)); bottom: -25%; right: -15%; animation: aurora-drift 34s ease-in-out infinite reverse; }
+.aurora-3 { background: hsl(260 80% 60%); top: 30%; left: 40%; width: 35vmax; height: 35vmax; opacity: 0.08; animation: aurora-drift 40s ease-in-out infinite; }
+@keyframes aurora-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(12vw, 8vh) scale(1.1); }
+  66% { transform: translate(-8vw, 12vh) scale(0.95); }
+}
+.dot-grid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(hsl(var(--foreground) / 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(300px circle at var(--mx, 50%) var(--my, 30%), black, transparent 75%);
+  -webkit-mask-image: radial-gradient(300px circle at var(--mx, 50%) var(--my, 30%), black, transparent 75%);
+}
+.cursor-spotlight {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(500px circle at var(--mx, 50%) var(--my, 30%), hsl(var(--primary) / 0.07), transparent 60%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .aurora-blob { animation: none; }
+}

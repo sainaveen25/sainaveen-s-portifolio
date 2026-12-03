@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Code2, Server, Layout, Cloud, Database, Lock, Wrench, TestTube, Workflow, Globe } from "lucide-react";
+import { Bot, ListChecks, Code2, Server, Layout, Cloud, Database, Lock, Wrench, TestTube, Workflow, Globe } from "lucide-react";
 import TiltCard from "./TiltCard";
 
 const skillCategories = [
@@ -37,7 +37,7 @@ const skillCategories = [
   {
     title: "Cloud & DevOps",
     icon: Cloud,
-    skills: ["AWS (EC2, Lambda, S3, RDS, EKS, SQS, SNS, API Gateway, CloudWatch, IAM)", "Azure DevOps", "GCP", "Docker", "Kubernetes", "Terraform", "Jenkins", "GitHub Actions", "GitLab CI/CD"],
+    skills: ["AWS (EC2, Lambda, S3, RDS, EKS, SQS, SNS, API Gateway, CloudWatch, IAM)", "Azure DevOps", "GCP", "Docker", "Kubernetes (Helm)", "Ansible", "Terraform", "Jenkins", "GitHub Actions", "GitLab CI/CD"],
     gradient: "text-gradient-warm",
   },
   {
@@ -61,8 +61,20 @@ const skillCategories = [
   {
     title: "Testing & QA",
     icon: TestTube,
-    skills: ["JUnit", "Mockito", "Cucumber (BDD)", "JMeter", "SonarQube", "Postman", "Swagger/OpenAPI", "REST Assured"],
+    skills: ["JUnit", "Mockito", "Cucumber (BDD)", "JMeter", "SonarQube", "Postman", "Swagger/OpenAPI", "REST Assured", "Log4j"],
     gradient: "text-gradient-accent",
+  },
+  {
+    title: "AI & Automation",
+    icon: Bot,
+    skills: ["MCP Server Development", "AI Automation", "Devin", "Claude", "GPT (OpenAI)", "AI-Powered Development"],
+    gradient: "text-gradient",
+  },
+  {
+    title: "Methodologies",
+    icon: ListChecks,
+    skills: ["Agile/Scrum", "TDD", "BDD", "DevOps", "Domain-Driven Design", "12-Factor App"],
+    gradient: "text-gradient-warm",
   },
 ];
 
